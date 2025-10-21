@@ -66,3 +66,13 @@ button:focus-visible {
 		background-color: #f9f9f9;
 	}
 }
+ul{
+	display:flex;
+	gap:1vw;
+}
+li{
+	list-style:none;
+}
+button{
+	background-color:#ccc;
+}
